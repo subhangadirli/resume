@@ -141,6 +141,7 @@ hr.divider {
 }
 
 /* Technical Skills - compact (grid) */
+.section:has(.tech-row) { break-inside: avoid; }
 .tech-row {
   display: grid;
   grid-template-columns: 92pt 1fr;
