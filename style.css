@@ -111,7 +111,8 @@ hr.divider {
 /* Profiles */
 .profiles-grid {
   display: flex;
-  gap: 24pt;
+  flex-wrap: wrap;
+  gap: 6pt 24pt;
 }
 .profile-col {
   flex: 1;
